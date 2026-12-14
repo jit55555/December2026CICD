@@ -56,6 +56,8 @@ test.describe('Login', { tag: [Tag.AUTH] }, () => {
     await expect(page).toHaveURL(/requestPasswordResetCode/);
     await forgotPasswordPage.cancelButton.click();
     await loginPage.waitForReady();
+
+    // adding extra comment to check push CI CD Pipeline
   });
 });
 
